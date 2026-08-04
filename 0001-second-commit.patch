@@ -1,0 +1,19 @@
+From 78e07e24263a67c1ce6708c8190ca18264b46208 Mon Sep 17 00:00:00 2001
+From: Dedeepyaalahari <dedeepyaalahari07@gmail.com>
+Date: Tue, 4 Aug 2026 11:56:22 +0530
+Subject: [PATCH] second commit
+
+---
+ README.md | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/README.md b/README.md
+index 79c6f9b..c1f91f0 100644
+--- a/README.md
++++ b/README.md
+@@ -1 +1,2 @@
+ This is my first patch file.
++second line is added
+-- 
+2.52.0.windows.1
+
